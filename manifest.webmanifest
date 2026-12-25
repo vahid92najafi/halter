@@ -11,6 +11,21 @@
  "dir": "rtl",
  "background_color": "#161a21",
  "theme_color": "#161a21",
+ "share_target": {
+  "action": "share",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "files": [
+    {
+     "name": "video",
+     "accept": [
+      "video/*"
+     ]
+    }
+   ]
+  }
+ },
  "icons": [
   {
    "src": "icon-192.png",
