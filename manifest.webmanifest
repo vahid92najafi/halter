@@ -1,0 +1,32 @@
+{
+ "name": "هالتر",
+ "short_name": "هالتر",
+ "description": "ثبت تمرین، وزن بدن و تحرک",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "fa",
+ "dir": "rtl",
+ "background_color": "#161a21",
+ "theme_color": "#161a21",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
