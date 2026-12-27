@@ -9,8 +9,8 @@
  "orientation": "portrait",
  "lang": "fa",
  "dir": "rtl",
- "background_color": "#161a21",
- "theme_color": "#161a21",
+ "background_color": "#161719",
+ "theme_color": "#161719",
  "share_target": {
   "action": "share",
   "method": "POST",
